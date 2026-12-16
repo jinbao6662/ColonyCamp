@@ -1,0 +1,4971 @@
+{
+ "schema": 1,
+ "source": "外部数据参考/moves_base.json + moves_realtime.json",
+ "generated": "2026-12-16T15:13:20",
+ "count": 496,
+ "skipped_utility": 236,
+ "only_base": 0,
+ "only_realtime": 0,
+ "moves": [
+  {
+   "id": "m-comeuppance",
+   "name": "复仇",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 1,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-ruination",
+   "name": "大灾难",
+   "element": "土",
+   "type": "恶",
+   "class": "特殊",
+   "power": 1,
+   "cd": 1.18,
+   "range": 4.8
+  },
+  {
+   "id": "m-mud-slap",
+   "name": "掷泥",
+   "element": "土",
+   "type": "地面",
+   "class": "特殊",
+   "power": 20,
+   "cd": 1.18,
+   "range": 2.9
+  },
+  {
+   "id": "m-power-trip",
+   "name": "嚣张",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 20,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-stored-power",
+   "name": "辅助力量",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 20,
+   "cd": 1.18,
+   "range": 3.7
+  },
+  {
+   "id": "m-bone-rush",
+   "name": "骨棒乱打",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-rock-blast",
+   "name": "岩石爆击",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 4.3
+  },
+  {
+   "id": "m-astonish",
+   "name": "惊吓",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-lick",
+   "name": "舌舔",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-rollout",
+   "name": "滚动",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-sand-tomb",
+   "name": "流沙深渊",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 35,
+   "cd": 1.18,
+   "range": 3.6
+  },
+  {
+   "id": "m-accelerock",
+   "name": "冲岩",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.45
+  },
+  {
+   "id": "m-disarming-voice",
+   "name": "魅惑之声",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.7
+  },
+  {
+   "id": "m-fairy-wind",
+   "name": "妖精之风",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.8
+  },
+  {
+   "id": "m-salt-cure",
+   "name": "盐腌",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 4.6
+  },
+  {
+   "id": "m-shadow-sneak",
+   "name": "影子偷袭",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.45
+  },
+  {
+   "id": "m-twin-beam",
+   "name": "双光束",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 4.8
+  },
+  {
+   "id": "m-bonemerang",
+   "name": "骨头回力镖",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.1
+  },
+  {
+   "id": "m-confusion",
+   "name": "念力",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 3.6
+  },
+  {
+   "id": "m-draining-kiss",
+   "name": "吸取之吻",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 2.7
+  },
+  {
+   "id": "m-last-respects",
+   "name": "扫墓",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.8
+  },
+  {
+   "id": "m-payback",
+   "name": "以牙还牙",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-rage-fist",
+   "name": "愤怒之拳",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.48
+  },
+  {
+   "id": "m-rock-throw",
+   "name": "落石",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.1
+  },
+  {
+   "id": "m-smack-down",
+   "name": "击落",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 3.9
+  },
+  {
+   "id": "m-mud-shot",
+   "name": "泥巴射击",
+   "element": "土",
+   "type": "地面",
+   "class": "特殊",
+   "power": 55,
+   "cd": 1.32,
+   "range": 3.8
+  },
+  {
+   "id": "m-snarl",
+   "name": "大声咆哮",
+   "element": "土",
+   "type": "恶",
+   "class": "特殊",
+   "power": 55,
+   "cd": 1.32,
+   "range": 4.6
+  },
+  {
+   "id": "m-ancient-power",
+   "name": "原始之力",
+   "element": "土",
+   "type": "岩石",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.5
+  },
+  {
+   "id": "m-assurance",
+   "name": "恶意追击",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-beat-up",
+   "name": "围攻",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.8
+  },
+  {
+   "id": "m-bite",
+   "name": "咬住",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-brutal-swing",
+   "name": "狂舞挥打",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-bulldoze",
+   "name": "重踏",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.48
+  },
+  {
+   "id": "m-fling",
+   "name": "投掷",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.8
+  },
+  {
+   "id": "m-psywave",
+   "name": "精神波",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.8
+  },
+  {
+   "id": "m-rock-tomb",
+   "name": "岩石封锁",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.1
+  },
+  {
+   "id": "m-shadow-punch",
+   "name": "暗影拳",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-thief",
+   "name": "小偷",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-hex",
+   "name": "祸不单行",
+   "element": "土",
+   "type": "幽灵",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.3
+  },
+  {
+   "id": "m-knock-off",
+   "name": "拍落",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.45
+  },
+  {
+   "id": "m-psybeam",
+   "name": "幻象光线",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.6
+  },
+  {
+   "id": "m-stone-axe",
+   "name": "岩斧",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.48
+  },
+  {
+   "id": "m-mirror-coat",
+   "name": "镜面反射",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.8
+  },
+  {
+   "id": "m-mystical-power",
+   "name": "神秘之力",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.3
+  },
+  {
+   "id": "m-night-shade",
+   "name": "黑夜魔影",
+   "element": "土",
+   "type": "幽灵",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.8
+  },
+  {
+   "id": "m-night-slash",
+   "name": "暗袭要害",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.48
+  },
+  {
+   "id": "m-psycho-cut",
+   "name": "精神利刃",
+   "element": "土",
+   "type": "超能力",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.1
+  },
+  {
+   "id": "m-psyshield-bash",
+   "name": "屏障猛攻",
+   "element": "土",
+   "type": "超能力",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-scorching-sands",
+   "name": "热沙大地",
+   "element": "土",
+   "type": "地面",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.6
+  },
+  {
+   "id": "m-shadow-claw",
+   "name": "暗影爪",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.47
+  },
+  {
+   "id": "m-sucker-punch",
+   "name": "突袭",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-lash-out",
+   "name": "泄愤",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 3.3
+  },
+  {
+   "id": "m-natures-madness",
+   "name": "自然之怒",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.8
+  },
+  {
+   "id": "m-psychic-noise",
+   "name": "精神噪音",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.6
+  },
+  {
+   "id": "m-rock-slide",
+   "name": "岩崩",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.8
+  },
+  {
+   "id": "m-spirit-break",
+   "name": "灵魂冲击",
+   "element": "土",
+   "type": "妖精",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.48
+  },
+  {
+   "id": "m-stomping-tantrum",
+   "name": "跺脚",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-wicked-blow",
+   "name": "暗冥强击",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.48
+  },
+  {
+   "id": "m-alluring-voice",
+   "name": "魅诱之声",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.5
+  },
+  {
+   "id": "m-crunch",
+   "name": "咬碎",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-dark-pulse",
+   "name": "恶之波动",
+   "element": "土",
+   "type": "恶",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.8
+  },
+  {
+   "id": "m-dazzling-gleam",
+   "name": "魔法闪耀",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.7
+  },
+  {
+   "id": "m-dig",
+   "name": "挖洞",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-drill-run",
+   "name": "直冲钻",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-expanding-force",
+   "name": "广域战力",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 5.0
+  },
+  {
+   "id": "m-extrasensory",
+   "name": "神通力",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-false-surrender",
+   "name": "假跪真撞",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-hyperspace-hole",
+   "name": "异次元洞",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.8
+  },
+  {
+   "id": "m-jaw-lock",
+   "name": "紧咬不放",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-power-gem",
+   "name": "力量宝石",
+   "element": "土",
+   "type": "岩石",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.9
+  },
+  {
+   "id": "m-psyblade",
+   "name": "精神剑",
+   "element": "土",
+   "type": "超能力",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.47
+  },
+  {
+   "id": "m-psyshock",
+   "name": "精神冲击",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.4
+  },
+  {
+   "id": "m-shadow-ball",
+   "name": "暗影球",
+   "element": "土",
+   "type": "幽灵",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.9
+  },
+  {
+   "id": "m-spirit-shackle",
+   "name": "缝影",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.8
+  },
+  {
+   "id": "m-throat-chop",
+   "name": "深渊突刺",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-zen-headbutt",
+   "name": "意念头锤",
+   "element": "土",
+   "type": "超能力",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-darkest-lariat",
+   "name": "ＤＤ金勾臂",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.46
+  },
+  {
+   "id": "m-kowtow-cleave",
+   "name": "仆刀",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.48
+  },
+  {
+   "id": "m-night-daze",
+   "name": "暗黑爆破",
+   "element": "土",
+   "type": "恶",
+   "class": "特殊",
+   "power": 85,
+   "cd": 1.52,
+   "range": 3.6
+  },
+  {
+   "id": "m-psychic-fangs",
+   "name": "精神之牙",
+   "element": "土",
+   "type": "超能力",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.47
+  },
+  {
+   "id": "m-earth-power",
+   "name": "大地之力",
+   "element": "土",
+   "type": "地面",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.4
+  },
+  {
+   "id": "m-lands-wrath",
+   "name": "大地神力",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 3.8
+  },
+  {
+   "id": "m-phantom-force",
+   "name": "潜灵奇袭",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-play-rough",
+   "name": "嬉闹",
+   "element": "土",
+   "type": "妖精",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.45
+  },
+  {
+   "id": "m-psychic",
+   "name": "精神强念",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.9
+  },
+  {
+   "id": "m-spectral-thief",
+   "name": "暗影偷盗",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-thousand-arrows",
+   "name": "千箭齐发",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 5.2
+  },
+  {
+   "id": "m-thousand-waves",
+   "name": "千波激荡",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 3.8
+  },
+  {
+   "id": "m-fissure",
+   "name": "地裂",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 95,
+   "cd": 1.59,
+   "range": 4.6
+  },
+  {
+   "id": "m-foul-play",
+   "name": "移花接木",
+   "element": "土",
+   "type": "恶",
+   "class": "物理",
+   "power": 95,
+   "cd": 1.59,
+   "range": 1.45
+  },
+  {
+   "id": "m-high-horsepower",
+   "name": "十万马力",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 95,
+   "cd": 1.59,
+   "range": 1.48
+  },
+  {
+   "id": "m-luster-purge",
+   "name": "洁净光芒",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 5.2
+  },
+  {
+   "id": "m-mist-ball",
+   "name": "薄雾球",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 4.8
+  },
+  {
+   "id": "m-moonblast",
+   "name": "月亮之力",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 5.3
+  },
+  {
+   "id": "m-diamond-storm",
+   "name": "钻石风暴",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.2
+  },
+  {
+   "id": "m-dream-eater",
+   "name": "食梦",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.4
+  },
+  {
+   "id": "m-earthquake",
+   "name": "地震",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 3.5
+  },
+  {
+   "id": "m-misty-explosion",
+   "name": "薄雾炸裂",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 2.8
+  },
+  {
+   "id": "m-moongeist-beam",
+   "name": "暗影之光",
+   "element": "土",
+   "type": "幽灵",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.9
+  },
+  {
+   "id": "m-photon-geyser",
+   "name": "光子喷涌",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.5
+  },
+  {
+   "id": "m-psystrike",
+   "name": "精神击破",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.4
+  },
+  {
+   "id": "m-sandsear-storm",
+   "name": "热沙风暴",
+   "element": "土",
+   "type": "地面",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.9
+  },
+  {
+   "id": "m-springtide-storm",
+   "name": "阳春风暴",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.0
+  },
+  {
+   "id": "m-stone-edge",
+   "name": "尖石攻击",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.6
+  },
+  {
+   "id": "m-poltergeist",
+   "name": "灵骚",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 110,
+   "cd": 1.7,
+   "range": 4.9
+  },
+  {
+   "id": "m-astral-barrage",
+   "name": "星碎",
+   "element": "土",
+   "type": "幽灵",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 3.8
+  },
+  {
+   "id": "m-future-sight",
+   "name": "预知未来",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.5
+  },
+  {
+   "id": "m-headlong-rush",
+   "name": "突飞猛扑",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-meteor-beam",
+   "name": "流星光束",
+   "element": "土",
+   "type": "岩石",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.9
+  },
+  {
+   "id": "m-precipice-blades",
+   "name": "断崖之剑",
+   "element": "土",
+   "type": "地面",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.4
+  },
+  {
+   "id": "m-shadow-force",
+   "name": "暗影潜袭",
+   "element": "土",
+   "type": "幽灵",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-fleur-cannon",
+   "name": "花朵加农炮",
+   "element": "土",
+   "type": "妖精",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 5.4
+  },
+  {
+   "id": "m-psycho-boost",
+   "name": "精神突进",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 140,
+   "cd": 1.8,
+   "range": 5.2
+  },
+  {
+   "id": "m-head-smash",
+   "name": "双刃头锤",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 150,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-rock-wrecker",
+   "name": "岩石炮",
+   "element": "土",
+   "type": "岩石",
+   "class": "物理",
+   "power": 150,
+   "cd": 1.8,
+   "range": 5.2
+  },
+  {
+   "id": "m-prismatic-laser",
+   "name": "棱镜镭射",
+   "element": "土",
+   "type": "超能力",
+   "class": "特殊",
+   "power": 160,
+   "cd": 1.8,
+   "range": 6.0
+  },
+  {
+   "id": "m-poison-sting",
+   "name": "毒针",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 15,
+   "cd": 1.18,
+   "range": 3.4
+  },
+  {
+   "id": "m-absorb",
+   "name": "吸取",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 20,
+   "cd": 1.18,
+   "range": 3.2
+  },
+  {
+   "id": "m-infestation",
+   "name": "纠缠不休",
+   "element": "木",
+   "type": "虫",
+   "class": "特殊",
+   "power": 20,
+   "cd": 1.18,
+   "range": 3.2
+  },
+  {
+   "id": "m-bullet-seed",
+   "name": "种子机关枪",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 4.0
+  },
+  {
+   "id": "m-pin-missile",
+   "name": "飞弹针",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 5.1
+  },
+  {
+   "id": "m-mortal-spin",
+   "name": "晶光转转",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 4.8
+  },
+  {
+   "id": "m-smog",
+   "name": "浊雾",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 30,
+   "cd": 1.18,
+   "range": 4.6
+  },
+  {
+   "id": "m-acid",
+   "name": "溶解液",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.6
+  },
+  {
+   "id": "m-acid-spray",
+   "name": "酸液炸弹",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.7
+  },
+  {
+   "id": "m-branch-poke",
+   "name": "木枝突刺",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-fury-cutter",
+   "name": "连斩",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-leafage",
+   "name": "树叶",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.3
+  },
+  {
+   "id": "m-mega-drain",
+   "name": "超级吸取",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.7
+  },
+  {
+   "id": "m-vine-whip",
+   "name": "藤鞭",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 45,
+   "cd": 1.25,
+   "range": 2.9
+  },
+  {
+   "id": "m-clear-smog",
+   "name": "清除之烟",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 3.9
+  },
+  {
+   "id": "m-fell-stinger",
+   "name": "致命针刺",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-poison-fang",
+   "name": "剧毒牙",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-poison-tail",
+   "name": "毒尾",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-pounce",
+   "name": "虫扑",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-struggle-bug",
+   "name": "虫之抵抗",
+   "element": "木",
+   "type": "虫",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 2.8
+  },
+  {
+   "id": "m-trailblaze",
+   "name": "起草",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.46
+  },
+  {
+   "id": "m-grassy-glide",
+   "name": "青草滑梯",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 55,
+   "cd": 1.32,
+   "range": 1.46
+  },
+  {
+   "id": "m-razor-leaf",
+   "name": "飞叶快刀",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 55,
+   "cd": 1.32,
+   "range": 4.1
+  },
+  {
+   "id": "m-barb-barrage",
+   "name": "毒千针",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-bug-bite",
+   "name": "虫咬",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-magical-leaf",
+   "name": "魔法叶",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.3
+  },
+  {
+   "id": "m-silver-wind",
+   "name": "银色旋风",
+   "element": "木",
+   "type": "虫",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.9
+  },
+  {
+   "id": "m-syrup-bomb",
+   "name": "糖浆炸弹",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.8
+  },
+  {
+   "id": "m-leaf-tornado",
+   "name": "青草搅拌器",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.3
+  },
+  {
+   "id": "m-sludge",
+   "name": "污泥攻击",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 3.8
+  },
+  {
+   "id": "m-venoshock",
+   "name": "毒液冲击",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.3
+  },
+  {
+   "id": "m-cross-poison",
+   "name": "十字毒刃",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.47
+  },
+  {
+   "id": "m-flower-trick",
+   "name": "千变万花",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.6
+  },
+  {
+   "id": "m-skitter-smack",
+   "name": "爬击",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.45
+  },
+  {
+   "id": "m-trop-kick",
+   "name": "热带踢",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.48
+  },
+  {
+   "id": "m-u-turn",
+   "name": "急速折返",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.45
+  },
+  {
+   "id": "m-giga-drain",
+   "name": "终极吸取",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.1
+  },
+  {
+   "id": "m-grass-knot",
+   "name": "打草结",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.46
+  },
+  {
+   "id": "m-horn-leech",
+   "name": "木角",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.47
+  },
+  {
+   "id": "m-apple-acid",
+   "name": "苹果酸",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-dire-claw",
+   "name": "克命爪",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-drum-beating",
+   "name": "鼓击",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.4
+  },
+  {
+   "id": "m-grass-pledge",
+   "name": "草之誓约",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-grav-apple",
+   "name": "万有引力",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-leech-life",
+   "name": "汲取",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-lunge",
+   "name": "猛扑",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-matcha-gotcha",
+   "name": "刷刷茶炮",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.8
+  },
+  {
+   "id": "m-poison-jab",
+   "name": "毒击",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-seed-bomb",
+   "name": "种子炸弹",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.3
+  },
+  {
+   "id": "m-x-scissor",
+   "name": "十字剪",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-attack-order",
+   "name": "攻击指令",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.4
+  },
+  {
+   "id": "m-bug-buzz",
+   "name": "虫鸣",
+   "element": "木",
+   "type": "虫",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.6
+  },
+  {
+   "id": "m-energy-ball",
+   "name": "能量球",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.8
+  },
+  {
+   "id": "m-first-impression",
+   "name": "迎头一击",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.33,
+   "range": 1.48
+  },
+  {
+   "id": "m-leaf-blade",
+   "name": "叶刃",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-petal-blizzard",
+   "name": "落英缤纷",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.7
+  },
+  {
+   "id": "m-pollen-puff",
+   "name": "花粉团",
+   "element": "木",
+   "type": "虫",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.8
+  },
+  {
+   "id": "m-sludge-bomb",
+   "name": "污泥炸弹",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.5
+  },
+  {
+   "id": "m-sludge-wave",
+   "name": "污泥波",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 4.9
+  },
+  {
+   "id": "m-ivy-cudgel",
+   "name": "棘藤棒",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-belch",
+   "name": "打嗝",
+   "element": "木",
+   "type": "毒",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 4.4
+  },
+  {
+   "id": "m-gunk-shot",
+   "name": "垃圾射击",
+   "element": "木",
+   "type": "毒",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 4.9
+  },
+  {
+   "id": "m-megahorn",
+   "name": "超级角击",
+   "element": "木",
+   "type": "虫",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-petal-dance",
+   "name": "花瓣舞",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 4.5
+  },
+  {
+   "id": "m-power-whip",
+   "name": "强力鞭打",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 3.6
+  },
+  {
+   "id": "m-seed-flare",
+   "name": "种子闪光",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.1
+  },
+  {
+   "id": "m-solar-beam",
+   "name": "日光束",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 6.0
+  },
+  {
+   "id": "m-wood-hammer",
+   "name": "木槌",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-solar-blade",
+   "name": "日光刃",
+   "element": "木",
+   "type": "草",
+   "class": "物理",
+   "power": 125,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-leaf-storm",
+   "name": "飞叶风暴",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 5.1
+  },
+  {
+   "id": "m-frenzy-plant",
+   "name": "疯狂植物",
+   "element": "木",
+   "type": "草",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 4.9
+  },
+  {
+   "id": "m-water-shuriken",
+   "name": "飞水手里剑",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 15,
+   "cd": 1.0,
+   "range": 4.5
+  },
+  {
+   "id": "m-triple-axel",
+   "name": "三旋击",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 20,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-icicle-spear",
+   "name": "冰锥",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 4.5
+  },
+  {
+   "id": "m-triple-dive",
+   "name": "三连钻",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-whirlpool",
+   "name": "潮旋",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 35,
+   "cd": 1.18,
+   "range": 3.7
+  },
+  {
+   "id": "m-aqua-jet",
+   "name": "水流喷射",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.46
+  },
+  {
+   "id": "m-bubble",
+   "name": "泡沫",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.6
+  },
+  {
+   "id": "m-ice-shard",
+   "name": "冰砾",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 4.6
+  },
+  {
+   "id": "m-powder-snow",
+   "name": "细雪",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.4
+  },
+  {
+   "id": "m-water-gun",
+   "name": "水枪",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.8
+  },
+  {
+   "id": "m-chilling-water",
+   "name": "泼冷水",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.6
+  },
+  {
+   "id": "m-icy-wind",
+   "name": "冰冻之风",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 55,
+   "cd": 1.32,
+   "range": 4.1
+  },
+  {
+   "id": "m-avalanche",
+   "name": "雪崩",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-flip-turn",
+   "name": "快速折返",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-frost-breath",
+   "name": "冰息",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 3.9
+  },
+  {
+   "id": "m-jet-punch",
+   "name": "喷射拳",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.15,
+   "range": 1.48
+  },
+  {
+   "id": "m-water-pulse",
+   "name": "水之波动",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-aurora-beam",
+   "name": "极光束",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 5.0
+  },
+  {
+   "id": "m-brine",
+   "name": "盐水",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.2
+  },
+  {
+   "id": "m-bubble-beam",
+   "name": "泡沫光线",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.7
+  },
+  {
+   "id": "m-glaciate",
+   "name": "冰封世界",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.8
+  },
+  {
+   "id": "m-ice-fang",
+   "name": "冰冻牙",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.45
+  },
+  {
+   "id": "m-octazooka",
+   "name": "章鱼桶炮",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.5
+  },
+  {
+   "id": "m-aqua-cutter",
+   "name": "水波刀",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.1
+  },
+  {
+   "id": "m-freeze-dry",
+   "name": "冷冻干燥",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.4
+  },
+  {
+   "id": "m-ice-punch",
+   "name": "冰冻拳",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-razor-shell",
+   "name": "贝壳刃",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.47
+  },
+  {
+   "id": "m-aqua-step",
+   "name": "流水旋舞",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-dive",
+   "name": "潜水",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-hydro-steam",
+   "name": "水蒸气",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-ice-spinner",
+   "name": "冰旋",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-scald",
+   "name": "热水",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.4
+  },
+  {
+   "id": "m-snipe-shot",
+   "name": "狙击",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 5.6
+  },
+  {
+   "id": "m-water-pledge",
+   "name": "水之誓约",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-waterfall",
+   "name": "攀瀑",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-fishious-rend",
+   "name": "鳃咬",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.48
+  },
+  {
+   "id": "m-icicle-crash",
+   "name": "冰柱坠击",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 4.9
+  },
+  {
+   "id": "m-liquidation",
+   "name": "水流裂破",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.48
+  },
+  {
+   "id": "m-aqua-tail",
+   "name": "水流尾",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-ice-beam",
+   "name": "冰冻光束",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 5.3
+  },
+  {
+   "id": "m-muddy-water",
+   "name": "浊流",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.8
+  },
+  {
+   "id": "m-sparkling-aria",
+   "name": "泡影的咏叹调",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.6
+  },
+  {
+   "id": "m-surf",
+   "name": "冲浪",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 5.2
+  },
+  {
+   "id": "m-sheer-cold",
+   "name": "绝对零度",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 4.8
+  },
+  {
+   "id": "m-crabhammer",
+   "name": "蟹钳锤",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-ice-hammer",
+   "name": "冰锤",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-blizzard",
+   "name": "暴风雪",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.2
+  },
+  {
+   "id": "m-hydro-pump",
+   "name": "水炮",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.5
+  },
+  {
+   "id": "m-origin-pulse",
+   "name": "根源波动",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.8
+  },
+  {
+   "id": "m-steam-eruption",
+   "name": "蒸汽爆炸",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.3
+  },
+  {
+   "id": "m-glacial-lance",
+   "name": "雪矛",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 4.8
+  },
+  {
+   "id": "m-wave-crash",
+   "name": "波动冲",
+   "element": "水",
+   "type": "水",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-freeze-shock",
+   "name": "冰冻伏特",
+   "element": "水",
+   "type": "冰",
+   "class": "物理",
+   "power": 140,
+   "cd": 1.8,
+   "range": 4.8
+  },
+  {
+   "id": "m-ice-burn",
+   "name": "极寒冷焰",
+   "element": "水",
+   "type": "冰",
+   "class": "特殊",
+   "power": 140,
+   "cd": 1.8,
+   "range": 4.8
+  },
+  {
+   "id": "m-hydro-cannon",
+   "name": "加农水炮",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 5.9
+  },
+  {
+   "id": "m-water-spout",
+   "name": "喷水",
+   "element": "水",
+   "type": "水",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 5.4
+  },
+  {
+   "id": "m-nuzzle",
+   "name": "蹭蹭脸颊",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 20,
+   "cd": 1.18,
+   "range": 1.43
+  },
+  {
+   "id": "m-scale-shot",
+   "name": "鳞射",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 4.5
+  },
+  {
+   "id": "m-fire-spin",
+   "name": "火焰旋涡",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 35,
+   "cd": 1.18,
+   "range": 3.8
+  },
+  {
+   "id": "m-dual-chop",
+   "name": "二连劈",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.46
+  },
+  {
+   "id": "m-ember",
+   "name": "火花",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.5
+  },
+  {
+   "id": "m-thunder-shock",
+   "name": "电击",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 4.0
+  },
+  {
+   "id": "m-twister",
+   "name": "龙卷风",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.8
+  },
+  {
+   "id": "m-charge-beam",
+   "name": "充电光束",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.9
+  },
+  {
+   "id": "m-dragon-darts",
+   "name": "龙箭",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.5
+  },
+  {
+   "id": "m-flame-charge",
+   "name": "蓄能焰袭",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.46
+  },
+  {
+   "id": "m-electroweb",
+   "name": "电网",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 55,
+   "cd": 1.32,
+   "range": 4.2
+  },
+  {
+   "id": "m-breaking-swipe",
+   "name": "广域破坏",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.48
+  },
+  {
+   "id": "m-dragon-breath",
+   "name": "龙息",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.0
+  },
+  {
+   "id": "m-dragon-rage",
+   "name": "龙之怒",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-dragon-tail",
+   "name": "龙尾",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.48
+  },
+  {
+   "id": "m-flame-wheel",
+   "name": "火焰轮",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-incinerate",
+   "name": "烧净",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 3.8
+  },
+  {
+   "id": "m-shock-wave",
+   "name": "电击波",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.2
+  },
+  {
+   "id": "m-fire-fang",
+   "name": "火焰牙",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.45
+  },
+  {
+   "id": "m-parabolic-charge",
+   "name": "抛物面充电",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 3.5
+  },
+  {
+   "id": "m-spark",
+   "name": "电光",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.46
+  },
+  {
+   "id": "m-thunder-fang",
+   "name": "雷电牙",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.45
+  },
+  {
+   "id": "m-burning-jealousy",
+   "name": "妒火",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.8
+  },
+  {
+   "id": "m-flame-burst",
+   "name": "烈焰溅射",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.4
+  },
+  {
+   "id": "m-volt-switch",
+   "name": "伏特替换",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.48
+  },
+  {
+   "id": "m-electro-ball",
+   "name": "电球",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.8
+  },
+  {
+   "id": "m-fire-punch",
+   "name": "火焰拳",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-mystical-fire",
+   "name": "魔法火焰",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.6
+  },
+  {
+   "id": "m-temper-flare",
+   "name": "豁出去",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.46
+  },
+  {
+   "id": "m-thunder-punch",
+   "name": "雷电拳",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-discharge",
+   "name": "放电",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.3
+  },
+  {
+   "id": "m-dragon-claw",
+   "name": "龙爪",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-fickle-beam",
+   "name": "随机光",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 5.4
+  },
+  {
+   "id": "m-fiery-dance",
+   "name": "火之舞",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.3
+  },
+  {
+   "id": "m-fire-lash",
+   "name": "火焰鞭",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.2
+  },
+  {
+   "id": "m-fire-pledge",
+   "name": "火之誓约",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-heat-crash",
+   "name": "高温重压",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-lava-plume",
+   "name": "喷烟",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.8
+  },
+  {
+   "id": "m-order-up",
+   "name": "上菜",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-overdrive",
+   "name": "破音",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.7
+  },
+  {
+   "id": "m-thunder-cage",
+   "name": "雷电囚笼",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.9
+  },
+  {
+   "id": "m-torch-song",
+   "name": "闪焰高歌",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.6
+  },
+  {
+   "id": "m-zing-zap",
+   "name": "麻麻刺刺",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-blaze-kick",
+   "name": "火焰踢",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.45
+  },
+  {
+   "id": "m-bolt-beak",
+   "name": "电喙",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.48
+  },
+  {
+   "id": "m-dragon-pulse",
+   "name": "龙之波动",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 85,
+   "cd": 1.52,
+   "range": 5.3
+  },
+  {
+   "id": "m-bitter-blade",
+   "name": "悔念剑",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-flamethrower",
+   "name": "喷射火焰",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 5.0
+  },
+  {
+   "id": "m-thunderbolt",
+   "name": "十万伏特",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 5.1
+  },
+  {
+   "id": "m-wild-charge",
+   "name": "疯狂伏特",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-heat-wave",
+   "name": "热风",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 95,
+   "cd": 1.59,
+   "range": 4.7
+  },
+  {
+   "id": "m-core-enforcer",
+   "name": "核心惩罚者",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.8
+  },
+  {
+   "id": "m-dragon-rush",
+   "name": "龙之俯冲",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-dynamax-cannon",
+   "name": "极巨炮",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 6.0
+  },
+  {
+   "id": "m-fusion-bolt",
+   "name": "交错闪电",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.6
+  },
+  {
+   "id": "m-fusion-flare",
+   "name": "交错火焰",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.5
+  },
+  {
+   "id": "m-inferno",
+   "name": "烈火深渊",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.6
+  },
+  {
+   "id": "m-magma-storm",
+   "name": "熔岩风暴",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.4
+  },
+  {
+   "id": "m-plasma-fists",
+   "name": "等离子闪电拳",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-sacred-fire",
+   "name": "神圣之火",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.6
+  },
+  {
+   "id": "m-searing-shot",
+   "name": "火焰弹",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.8
+  },
+  {
+   "id": "m-spacial-rend",
+   "name": "亚空裂斩",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.9
+  },
+  {
+   "id": "m-supercell-slam",
+   "name": "闪电强袭",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-wildbolt-storm",
+   "name": "鸣雷风暴",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.8
+  },
+  {
+   "id": "m-aura-wheel",
+   "name": "气场轮",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 110,
+   "cd": 1.7,
+   "range": 1.48
+  },
+  {
+   "id": "m-clanging-scales",
+   "name": "鳞片噪音",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 4.6
+  },
+  {
+   "id": "m-fire-blast",
+   "name": "大字爆炎",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.5
+  },
+  {
+   "id": "m-thunder",
+   "name": "打雷",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.5
+  },
+  {
+   "id": "m-armor-cannon",
+   "name": "铠农炮",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.6
+  },
+  {
+   "id": "m-double-shock",
+   "name": "电光双击",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-flare-blitz",
+   "name": "闪焰冲锋",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-glaive-rush",
+   "name": "巨剑突击",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-outrage",
+   "name": "逆鳞",
+   "element": "火",
+   "type": "龙",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-pyro-ball",
+   "name": "火焰球",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.1
+  },
+  {
+   "id": "m-raging-fury",
+   "name": "大愤慨",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-volt-tackle",
+   "name": "伏特攻击",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-zap-cannon",
+   "name": "电磁炮",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.8
+  },
+  {
+   "id": "m-blue-flare",
+   "name": "青焰",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 4.8
+  },
+  {
+   "id": "m-bolt-strike",
+   "name": "雷击",
+   "element": "火",
+   "type": "电",
+   "class": "物理",
+   "power": 130,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-burn-up",
+   "name": "燃尽",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 3.5
+  },
+  {
+   "id": "m-draco-meteor",
+   "name": "流星群",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 5.2
+  },
+  {
+   "id": "m-electro-shot",
+   "name": "电光束",
+   "element": "火",
+   "type": "电",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 5.0
+  },
+  {
+   "id": "m-overheat",
+   "name": "过热",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 130,
+   "cd": 1.8,
+   "range": 4.8
+  },
+  {
+   "id": "m-blast-burn",
+   "name": "爆炸烈焰",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 4.0
+  },
+  {
+   "id": "m-dragon-energy",
+   "name": "巨龙威能",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 5.9
+  },
+  {
+   "id": "m-eruption",
+   "name": "喷火",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 4.9
+  },
+  {
+   "id": "m-mind-blown",
+   "name": "惊爆大头",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 5.2
+  },
+  {
+   "id": "m-roar-of-time",
+   "name": "时光咆哮",
+   "element": "火",
+   "type": "龙",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 6.0
+  },
+  {
+   "id": "m-shell-trap",
+   "name": "陷阱甲壳",
+   "element": "火",
+   "type": "火",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-v-create",
+   "name": "Ｖ热焰",
+   "element": "火",
+   "type": "火",
+   "class": "物理",
+   "power": 180,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-triple-kick",
+   "name": "三连踢",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 10,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-arm-thrust",
+   "name": "猛推",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 15,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-bind",
+   "name": "绑紧",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 15,
+   "cd": 1.18,
+   "range": 4.6
+  },
+  {
+   "id": "m-fury-attack",
+   "name": "乱击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 15,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-wrap",
+   "name": "紧束",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 15,
+   "cd": 1.18,
+   "range": 4.6
+  },
+  {
+   "id": "m-fury-swipes",
+   "name": "乱抓",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 18,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-population-bomb",
+   "name": "鼠数儿",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 20,
+   "cd": 1.18,
+   "range": 4.8
+  },
+  {
+   "id": "m-rage",
+   "name": "愤怒",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 20,
+   "cd": 1.18,
+   "range": 1.46
+  },
+  {
+   "id": "m-tail-slap",
+   "name": "扫尾拍打",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 25,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-double-kick",
+   "name": "二连踢",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.18,
+   "range": 1.48
+  },
+  {
+   "id": "m-feint",
+   "name": "佯攻",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 30,
+   "cd": 1.0,
+   "range": 1.44
+  },
+  {
+   "id": "m-camp_quick",
+   "name": "抢拍轻击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 34,
+   "cd": 1.03,
+   "range": 1.42
+  },
+  {
+   "id": "m-double-hit",
+   "name": "二连击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 35,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-peck",
+   "name": "啄",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 35,
+   "cd": 1.18,
+   "range": 1.45
+  },
+  {
+   "id": "m-camp_guard",
+   "name": "护身反击",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 38,
+   "cd": 1.55,
+   "range": 1.45
+  },
+  {
+   "id": "m-bullet-punch",
+   "name": "子弹拳",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.48
+  },
+  {
+   "id": "m-dual-wingbeat",
+   "name": "双翼",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.46
+  },
+  {
+   "id": "m-echoed-voice",
+   "name": "回声",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.6
+  },
+  {
+   "id": "m-fake-out",
+   "name": "击掌奇袭",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.45
+  },
+  {
+   "id": "m-false-swipe",
+   "name": "点到为止",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.48
+  },
+  {
+   "id": "m-gust",
+   "name": "起风",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.21,
+   "range": 3.4
+  },
+  {
+   "id": "m-mach-punch",
+   "name": "音速拳",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.45
+  },
+  {
+   "id": "m-pay-day",
+   "name": "聚宝功",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 4.1
+  },
+  {
+   "id": "m-pound",
+   "name": "拍击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-power-up-punch",
+   "name": "增强拳",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.48
+  },
+  {
+   "id": "m-quick-attack",
+   "name": "电光一闪",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.03,
+   "range": 1.45
+  },
+  {
+   "id": "m-rock-smash",
+   "name": "碎岩",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-scratch",
+   "name": "抓",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-tackle",
+   "name": "撞击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 40,
+   "cd": 1.21,
+   "range": 1.45
+  },
+  {
+   "id": "m-vacuum-wave",
+   "name": "真空波",
+   "element": "金",
+   "type": "格斗",
+   "class": "特殊",
+   "power": 40,
+   "cd": 1.03,
+   "range": 3.5
+  },
+  {
+   "id": "m-camp_strike",
+   "name": "营地突击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-cut",
+   "name": "居合劈",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.48
+  },
+  {
+   "id": "m-gear-grind",
+   "name": "齿轮飞盘",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.1
+  },
+  {
+   "id": "m-metal-claw",
+   "name": "金属爪",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-rapid-spin",
+   "name": "高速旋转",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 50,
+   "cd": 1.28,
+   "range": 1.45
+  },
+  {
+   "id": "m-snore",
+   "name": "打鼾",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 3.3
+  },
+  {
+   "id": "m-terrain-pulse",
+   "name": "大地波动",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.3
+  },
+  {
+   "id": "m-weather-ball",
+   "name": "气象球",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 50,
+   "cd": 1.28,
+   "range": 4.8
+  },
+  {
+   "id": "m-acrobatics",
+   "name": "杂技",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 55,
+   "cd": 1.32,
+   "range": 1.48
+  },
+  {
+   "id": "m-vice-grip",
+   "name": "夹住",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 55,
+   "cd": 1.32,
+   "range": 1.46
+  },
+  {
+   "id": "m-aerial-ace",
+   "name": "燕返",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.48
+  },
+  {
+   "id": "m-air-cutter",
+   "name": "空气利刃",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.3
+  },
+  {
+   "id": "m-bide",
+   "name": "忍耐",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.15,
+   "range": 1.46
+  },
+  {
+   "id": "m-circle-throw",
+   "name": "巴投",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-covet",
+   "name": "渴望",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-double-iron-bash",
+   "name": "钢拳双击",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.48
+  },
+  {
+   "id": "m-force-palm",
+   "name": "发劲",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-frustration",
+   "name": "迁怒",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-hidden-power",
+   "name": "觉醒力量",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.2
+  },
+  {
+   "id": "m-natural-gift",
+   "name": "自然之恩",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-pluck",
+   "name": "啄食",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.45
+  },
+  {
+   "id": "m-present",
+   "name": "礼物",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-return",
+   "name": "报恩",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-revenge",
+   "name": "报复",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-round",
+   "name": "轮唱",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.2
+  },
+  {
+   "id": "m-sky-drop",
+   "name": "自由落体",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-spit-up",
+   "name": "喷出",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-storm-throw",
+   "name": "山岚摔",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-swift",
+   "name": "高速星星",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 60,
+   "cd": 1.35,
+   "range": 4.6
+  },
+  {
+   "id": "m-wing-attack",
+   "name": "翅膀攻击",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 60,
+   "cd": 1.35,
+   "range": 1.46
+  },
+  {
+   "id": "m-chatter",
+   "name": "喋喋不休",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 65,
+   "cd": 1.39,
+   "range": 4.6
+  },
+  {
+   "id": "m-horn-attack",
+   "name": "角撞",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.48
+  },
+  {
+   "id": "m-low-sweep",
+   "name": "下盘踢",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.44
+  },
+  {
+   "id": "m-stomp",
+   "name": "踩踏",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.39,
+   "range": 1.42
+  },
+  {
+   "id": "m-upper-hand",
+   "name": "快手还击",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 65,
+   "cd": 1.18,
+   "range": 1.44
+  },
+  {
+   "id": "m-counter",
+   "name": "双倍奉还",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-endeavor",
+   "name": "蛮干",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-facade",
+   "name": "硬撑",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-headbutt",
+   "name": "头锤",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.45
+  },
+  {
+   "id": "m-retaliate",
+   "name": "报仇",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.47
+  },
+  {
+   "id": "m-secret-power",
+   "name": "秘密之力",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 4.6
+  },
+  {
+   "id": "m-seismic-toss",
+   "name": "地球上投",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-slash",
+   "name": "劈开",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-smart-strike",
+   "name": "修长之角",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-steel-wing",
+   "name": "钢翼",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.46
+  },
+  {
+   "id": "m-vital-throw",
+   "name": "借力摔",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 70,
+   "cd": 1.42,
+   "range": 1.45
+  },
+  {
+   "id": "m-air-slash",
+   "name": "空气之刃",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.5
+  },
+  {
+   "id": "m-brick-break",
+   "name": "劈瓦",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-crush-claw",
+   "name": "撕裂爪",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.46
+  },
+  {
+   "id": "m-drain-punch",
+   "name": "吸取拳",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.45
+  },
+  {
+   "id": "m-flail",
+   "name": "抓狂",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.46
+  },
+  {
+   "id": "m-low-kick",
+   "name": "踢倒",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.48
+  },
+  {
+   "id": "m-metal-burst",
+   "name": "金属爆炸",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.6
+  },
+  {
+   "id": "m-relic-song",
+   "name": "古老之歌",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 75,
+   "cd": 1.46,
+   "range": 4.6
+  },
+  {
+   "id": "m-reversal",
+   "name": "绝处逢生",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.46
+  },
+  {
+   "id": "m-super-fang",
+   "name": "愤怒门牙",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 75,
+   "cd": 1.46,
+   "range": 1.48
+  },
+  {
+   "id": "m-anchor-shot",
+   "name": "掷锚",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-aura-sphere",
+   "name": "波导弹",
+   "element": "金",
+   "type": "格斗",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.8
+  },
+  {
+   "id": "m-body-press",
+   "name": "扑击",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-camp_focus",
+   "name": "蓄力重击",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.92,
+   "range": 1.45
+  },
+  {
+   "id": "m-crush-grip",
+   "name": "捏碎",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-drill-peck",
+   "name": "啄钻",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.47
+  },
+  {
+   "id": "m-extreme-speed",
+   "name": "神速",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.27,
+   "range": 1.48
+  },
+  {
+   "id": "m-flash-cannon",
+   "name": "加农光炮",
+   "element": "金",
+   "type": "钢",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 5.2
+  },
+  {
+   "id": "m-gyro-ball",
+   "name": "陀螺球",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.8
+  },
+  {
+   "id": "m-hard-press",
+   "name": "硬压",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-heavy-slam",
+   "name": "重磅冲撞",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.48
+  },
+  {
+   "id": "m-hyper-fang",
+   "name": "终结门牙",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.47
+  },
+  {
+   "id": "m-iron-head",
+   "name": "铁头",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-mega-punch",
+   "name": "百万吨重拳",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-oblivion-wing",
+   "name": "归天之翼",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.2
+  },
+  {
+   "id": "m-razor-wind",
+   "name": "旋风刀",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 3.8
+  },
+  {
+   "id": "m-slam",
+   "name": "摔打",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-strength",
+   "name": "怪力",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.46
+  },
+  {
+   "id": "m-submission",
+   "name": "深渊翻滚",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 80,
+   "cd": 1.49,
+   "range": 1.45
+  },
+  {
+   "id": "m-tera-blast",
+   "name": "太晶爆发",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 4.9
+  },
+  {
+   "id": "m-tri-attack",
+   "name": "三重攻击",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 80,
+   "cd": 1.49,
+   "range": 5.1
+  },
+  {
+   "id": "m-body-slam",
+   "name": "泰山压顶",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.46
+  },
+  {
+   "id": "m-bounce",
+   "name": "弹跳",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 85,
+   "cd": 1.52,
+   "range": 1.45
+  },
+  {
+   "id": "m-secret-sword",
+   "name": "神秘之剑",
+   "element": "金",
+   "type": "格斗",
+   "class": "特殊",
+   "power": 85,
+   "cd": 1.52,
+   "range": 4.4
+  },
+  {
+   "id": "m-final-gambit",
+   "name": "搏命",
+   "element": "金",
+   "type": "格斗",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.6
+  },
+  {
+   "id": "m-fly",
+   "name": "飞翔",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-hyper-voice",
+   "name": "巨声",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.7
+  },
+  {
+   "id": "m-meteor-mash",
+   "name": "彗星拳",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-raging-bull",
+   "name": "怒牛",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.46
+  },
+  {
+   "id": "m-revelation-dance",
+   "name": "觉醒之舞",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.6
+  },
+  {
+   "id": "m-rock-climb",
+   "name": "攀岩",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.46
+  },
+  {
+   "id": "m-sacred-sword",
+   "name": "圣剑",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.48
+  },
+  {
+   "id": "m-take-down",
+   "name": "猛撞",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 90,
+   "cd": 1.56,
+   "range": 1.47
+  },
+  {
+   "id": "m-uproar",
+   "name": "吵闹",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 90,
+   "cd": 1.56,
+   "range": 4.3
+  },
+  {
+   "id": "m-guillotine",
+   "name": "极落钳",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 95,
+   "cd": 1.59,
+   "range": 1.46
+  },
+  {
+   "id": "m-horn-drill",
+   "name": "角钻",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 95,
+   "cd": 1.59,
+   "range": 1.48
+  },
+  {
+   "id": "m-aeroblast",
+   "name": "气旋攻击",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.7
+  },
+  {
+   "id": "m-bleakwind-storm",
+   "name": "枯叶风暴",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.9
+  },
+  {
+   "id": "m-collision-course",
+   "name": "全开猛撞",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-cross-chop",
+   "name": "十字劈",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-dynamic-punch",
+   "name": "爆裂拳",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.46
+  },
+  {
+   "id": "m-egg-bomb",
+   "name": "炸蛋",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 4.8
+  },
+  {
+   "id": "m-flying-press",
+   "name": "飞身重压",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-hammer-arm",
+   "name": "臂锤",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.45
+  },
+  {
+   "id": "m-hyper-drill",
+   "name": "强力钻",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-iron-tail",
+   "name": "铁尾",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-judgment",
+   "name": "制裁光砾",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 100,
+   "cd": 1.63,
+   "range": 5.7
+  },
+  {
+   "id": "m-spin-out",
+   "name": "疾速转轮",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-sunsteel-strike",
+   "name": "流星闪冲",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 100,
+   "cd": 1.63,
+   "range": 1.48
+  },
+  {
+   "id": "m-hurricane",
+   "name": "暴风",
+   "element": "金",
+   "type": "飞行",
+   "class": "特殊",
+   "power": 110,
+   "cd": 1.7,
+   "range": 5.2
+  },
+  {
+   "id": "m-axe-kick",
+   "name": "下压踢",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.46
+  },
+  {
+   "id": "m-brave-bird",
+   "name": "勇鸟猛攻",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-close-combat",
+   "name": "近身战",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-double-edge",
+   "name": "舍身冲撞",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.45
+  },
+  {
+   "id": "m-dragon-ascent",
+   "name": "画龙点睛",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-focus-blast",
+   "name": "真气弹",
+   "element": "金",
+   "type": "格斗",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.4
+  },
+  {
+   "id": "m-make-it-rain",
+   "name": "淘金潮",
+   "element": "金",
+   "type": "钢",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.1
+  },
+  {
+   "id": "m-mega-kick",
+   "name": "百万吨重踢",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-multi-attack",
+   "name": "多属性攻击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-superpower",
+   "name": "蛮力",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-techno-blast",
+   "name": "高科技光炮",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 4.6
+  },
+  {
+   "id": "m-tera-starstorm",
+   "name": "晶光星群",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 120,
+   "cd": 1.77,
+   "range": 5.6
+  },
+  {
+   "id": "m-thrash",
+   "name": "大闹一番",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 120,
+   "cd": 1.77,
+   "range": 1.48
+  },
+  {
+   "id": "m-high-jump-kick",
+   "name": "飞膝踢",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 130,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-skull-bash",
+   "name": "火箭头锤",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 130,
+   "cd": 1.8,
+   "range": 1.46
+  },
+  {
+   "id": "m-steel-roller",
+   "name": "铁滚轮",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 130,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-boomburst",
+   "name": "爆音波",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 140,
+   "cd": 1.8,
+   "range": 5.4
+  },
+  {
+   "id": "m-doom-desire",
+   "name": "破灭之愿",
+   "element": "金",
+   "type": "钢",
+   "class": "特殊",
+   "power": 140,
+   "cd": 1.8,
+   "range": 5.7
+  },
+  {
+   "id": "m-last-resort",
+   "name": "珍藏",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 140,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-sky-attack",
+   "name": "神鸟猛击",
+   "element": "金",
+   "type": "飞行",
+   "class": "物理",
+   "power": 140,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-steel-beam",
+   "name": "铁蹄光线",
+   "element": "金",
+   "type": "钢",
+   "class": "特殊",
+   "power": 140,
+   "cd": 1.8,
+   "range": 6.0
+  },
+  {
+   "id": "m-focus-punch",
+   "name": "真气拳",
+   "element": "金",
+   "type": "格斗",
+   "class": "物理",
+   "power": 150,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-giga-impact",
+   "name": "终极冲击",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 150,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-hyper-beam",
+   "name": "破坏光线",
+   "element": "金",
+   "type": "一般",
+   "class": "特殊",
+   "power": 150,
+   "cd": 1.8,
+   "range": 6.0
+  },
+  {
+   "id": "m-gigaton-hammer",
+   "name": "巨力锤",
+   "element": "金",
+   "type": "钢",
+   "class": "物理",
+   "power": 160,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-self-destruct",
+   "name": "玉石俱碎",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 200,
+   "cd": 1.8,
+   "range": 1.48
+  },
+  {
+   "id": "m-explosion",
+   "name": "大爆炸",
+   "element": "金",
+   "type": "一般",
+   "class": "物理",
+   "power": 250,
+   "cd": 1.8,
+   "range": 1.48
+  }
+ ]
+}

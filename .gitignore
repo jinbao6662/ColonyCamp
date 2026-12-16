@@ -1,0 +1,15 @@
+# Godot / editor caches
+game/.godot/
+game/.mono/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# Machine settings and runtime outputs
+launcher_config.json
+launcher_error.log
+*.tmp
+*.log
+build/
+dist/

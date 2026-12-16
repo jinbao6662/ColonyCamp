@@ -1,0 +1,64 @@
+
+=== Python unit tests ===
+test_all_existing_images_decode (test_pipeline.ArtTests.test_all_existing_images_decode) ... ok
+test_all_placeholder_images (test_pipeline.ArtTests.test_all_placeholder_images) ... ok
+test_gdscript_utf8 (test_pipeline.ArtTests.test_gdscript_utf8) ... ok
+test_real_art_import (test_pipeline.ArtTests.test_real_art_import) ... ok
+test_atomic_json_and_nonfinite_failure (test_pipeline.DataTests.test_atomic_json_and_nonfinite_failure) ... ok
+test_check_only_does_not_write (test_pipeline.DataTests.test_check_only_does_not_write) ... ok
+test_duplicate_rejected (test_pipeline.DataTests.test_duplicate_rejected) ... ok
+test_finite_numbers (test_pipeline.DataTests.test_finite_numbers) ... ok
+test_import_art_rejects_traversal_before_open (test_pipeline.DataTests.test_import_art_rejects_traversal_before_open) ... ok
+test_moves_match_committed_data (test_pipeline.DataTests.test_moves_match_committed_data) ... ok
+test_no_overwrite_on_validation_error (test_pipeline.DataTests.test_no_overwrite_on_validation_error) ... ok
+test_reject_path_traversal (test_pipeline.DataTests.test_reject_path_traversal) ... ok
+test_scale_bounds (test_pipeline.DataTests.test_scale_bounds) ... ok
+test_sheet_matches_committed_data (test_pipeline.DataTests.test_sheet_matches_committed_data) ... ok
+test_unknown_fields_preserved (test_pipeline.DataTests.test_unknown_fields_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.207s
+
+OK
+读取：/mnt/data/work/ColonyCamp/game/物种导入表.xlsx
+  找到 40 行数据
+  有效物种 40 条
+  素材：立绘 0 / 世界贴图 0
+  校验：没有问题
+  ⚠️  这些物种还没有任何贴图（游戏里会显示五行占位图）：0001, 0002, 0003, 0004, 0005, 0006, 0007, 0008, 0009, 0010, 0011, 0012 …
+（--check：未写入文件）
+读取：/mnt/data/work/ColonyCamp/game/物种导入表.xlsx
+  找到 2 行数据
+  有效物种 1 条
+  素材：立绘 0 / 世界贴图 0
+  ❌ 1 个错误（这些行被跳过）：
+     整表 [0001].key: 编号和第 0 行重复，请修正后重新导出
+  ⚠️  1 个警告（已自动处理）：
+     整表 [0001].name: 名字为空，暂时用编号显示
+  ⚠️  这些物种还没有任何贴图（游戏里会显示五行占位图）：0001
+❌ 数据校验失败或没有有效记录，拒绝覆盖现有数据文件。请检查表格。
+[PASS] Python unit tests (exit=0)
+
+=== export_data.py --check ===
+读取：/mnt/data/work/ColonyCamp/game/物种导入表.xlsx
+  找到 40 行数据
+  有效物种 40 条
+  素材：立绘 0 / 世界贴图 0
+  校验：没有问题
+  ⚠️  这些物种还没有任何贴图（游戏里会显示五行占位图）：0001, 0002, 0003, 0004, 0005, 0006, 0007, 0008, 0009, 0010, 0011, 0012 …
+（--check：未写入文件）
+[PASS] export_data.py --check (exit=0)
+
+=== export_moves.py --check ===
+招式 496 条（丢掉变化招式 236 条）
+  五行分布：{'土': 116, '木': 71, '水': 56, '火': 90, '金': 163}
+  只在一张表里出现的：base 0 / realtime 0
+（--check：未写入文件）
+[PASS] export_moves.py --check (exit=0)
+
+[SKIP] Godot executable not found. Game runtime NOT verified.
+
+Validation: PASS (3/3 executed stages passed)
+
+Python syntax compilation: PASS
+Actual command exit code: 0

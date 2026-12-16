@@ -1,0 +1,613 @@
+{
+ "schema": 2,
+ "generated": "2026-12-16T18:46:58",
+ "source_mtime": 1797354107,
+ "count": 40,
+ "packs": {
+  "0001": {
+   "key": "0001",
+   "portrait": {
+    "path": "res://art/species/0001.png",
+    "w": 512,
+    "h": 386,
+    "bytes": 338499
+   },
+   "world": {
+    "path": "res://art/species/0001_world.png",
+    "w": 170,
+    "h": 128,
+    "bytes": 41971
+   }
+  },
+  "0002": {
+   "key": "0002",
+   "portrait": {
+    "path": "res://art/species/0002.png",
+    "w": 357,
+    "h": 332,
+    "bytes": 134154
+   },
+   "world": {
+    "path": "res://art/species/0002_world.png",
+    "w": 138,
+    "h": 128,
+    "bytes": 31799
+   }
+  },
+  "0003": {
+   "key": "0003",
+   "portrait": {
+    "path": "res://art/species/0003.png",
+    "w": 512,
+    "h": 478,
+    "bytes": 284358
+   },
+   "world": {
+    "path": "res://art/species/0003_world.png",
+    "w": 137,
+    "h": 128,
+    "bytes": 31972
+   }
+  },
+  "0004": {
+   "key": "0004",
+   "portrait": {
+    "path": "res://art/species/0004.png",
+    "w": 512,
+    "h": 496,
+    "bytes": 394771
+   },
+   "world": {
+    "path": "res://art/species/0004_world.png",
+    "w": 132,
+    "h": 128,
+    "bytes": 33710
+   }
+  },
+  "0005": {
+   "key": "0005",
+   "portrait": {
+    "path": "res://art/species/0005.png",
+    "w": 512,
+    "h": 435,
+    "bytes": 422924
+   },
+   "world": {
+    "path": "res://art/species/0005_world.png",
+    "w": 151,
+    "h": 128,
+    "bytes": 43687
+   }
+  },
+  "0006": {
+   "key": "0006",
+   "portrait": {
+    "path": "res://art/species/0006.png",
+    "w": 512,
+    "h": 491,
+    "bytes": 339679
+   },
+   "world": {
+    "path": "res://art/species/0006_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 26196
+   }
+  },
+  "0007": {
+   "key": "0007",
+   "portrait": {
+    "path": "res://art/species/0007.png",
+    "w": 512,
+    "h": 497,
+    "bytes": 347992
+   },
+   "world": {
+    "path": "res://art/species/0007_world.png",
+    "w": 132,
+    "h": 128,
+    "bytes": 29617
+   }
+  },
+  "0008": {
+   "key": "0008",
+   "portrait": {
+    "path": "res://art/species/0008.png",
+    "w": 512,
+    "h": 446,
+    "bytes": 329555
+   },
+   "world": {
+    "path": "res://art/species/0008_world.png",
+    "w": 147,
+    "h": 128,
+    "bytes": 32619
+   }
+  },
+  "0009": {
+   "key": "0009",
+   "portrait": {
+    "path": "res://art/species/0009.png",
+    "w": 512,
+    "h": 489,
+    "bytes": 377582
+   },
+   "world": {
+    "path": "res://art/species/0009_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 32902
+   }
+  },
+  "0010": {
+   "key": "0010",
+   "portrait": {
+    "path": "res://art/species/0010.png",
+    "w": 512,
+    "h": 499,
+    "bytes": 445545
+   },
+   "world": {
+    "path": "res://art/species/0010_world.png",
+    "w": 131,
+    "h": 128,
+    "bytes": 35753
+   }
+  },
+  "0011": {
+   "key": "0011",
+   "portrait": {
+    "path": "res://art/species/0011.png",
+    "w": 512,
+    "h": 506,
+    "bytes": 445071
+   },
+   "world": {
+    "path": "res://art/species/0011_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 32120
+   }
+  },
+  "0012": {
+   "key": "0012",
+   "portrait": {
+    "path": "res://art/species/0012.png",
+    "w": 471,
+    "h": 512,
+    "bytes": 262254
+   },
+   "world": {
+    "path": "res://art/species/0012_world.png",
+    "w": 118,
+    "h": 128,
+    "bytes": 21294
+   }
+  },
+  "0013": {
+   "key": "0013",
+   "portrait": {
+    "path": "res://art/species/0013.png",
+    "w": 510,
+    "h": 512,
+    "bytes": 463045
+   },
+   "world": {
+    "path": "res://art/species/0013_world.png",
+    "w": 128,
+    "h": 128,
+    "bytes": 34443
+   }
+  },
+  "0014": {
+   "key": "0014",
+   "portrait": {
+    "path": "res://art/species/0014.png",
+    "w": 512,
+    "h": 508,
+    "bytes": 433761
+   },
+   "world": {
+    "path": "res://art/species/0014_world.png",
+    "w": 129,
+    "h": 128,
+    "bytes": 34198
+   }
+  },
+  "0015": {
+   "key": "0015",
+   "portrait": {
+    "path": "res://art/species/0015.png",
+    "w": 512,
+    "h": 504,
+    "bytes": 347708
+   },
+   "world": {
+    "path": "res://art/species/0015_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 28282
+   }
+  },
+  "0016": {
+   "key": "0016",
+   "portrait": {
+    "path": "res://art/species/0016.png",
+    "w": 512,
+    "h": 475,
+    "bytes": 321908
+   },
+   "world": {
+    "path": "res://art/species/0016_world.png",
+    "w": 138,
+    "h": 128,
+    "bytes": 24740
+   }
+  },
+  "0017": {
+   "key": "0017",
+   "portrait": {
+    "path": "res://art/species/0017.png",
+    "w": 512,
+    "h": 486,
+    "bytes": 383421
+   },
+   "world": {
+    "path": "res://art/species/0017_world.png",
+    "w": 135,
+    "h": 128,
+    "bytes": 30367
+   }
+  },
+  "0018": {
+   "key": "0018",
+   "portrait": {
+    "path": "res://art/species/0018.png",
+    "w": 512,
+    "h": 488,
+    "bytes": 414295
+   },
+   "world": {
+    "path": "res://art/species/0018_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 34860
+   }
+  },
+  "0019": {
+   "key": "0019",
+   "portrait": {
+    "path": "res://art/species/0019.png",
+    "w": 510,
+    "h": 512,
+    "bytes": 562632
+   },
+   "world": {
+    "path": "res://art/species/0019_world.png",
+    "w": 127,
+    "h": 128,
+    "bytes": 39719
+   }
+  },
+  "0020": {
+   "key": "0020",
+   "portrait": {
+    "path": "res://art/species/0020.png",
+    "w": 488,
+    "h": 512,
+    "bytes": 381892
+   },
+   "world": {
+    "path": "res://art/species/0020_world.png",
+    "w": 122,
+    "h": 128,
+    "bytes": 27758
+   }
+  },
+  "0021": {
+   "key": "0021",
+   "portrait": {
+    "path": "res://art/species/0021.png",
+    "w": 512,
+    "h": 490,
+    "bytes": 236532
+   },
+   "world": {
+    "path": "res://art/species/0021_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 21260
+   }
+  },
+  "0022": {
+   "key": "0022",
+   "portrait": {
+    "path": "res://art/species/0022.png",
+    "w": 512,
+    "h": 503,
+    "bytes": 440177
+   },
+   "world": {
+    "path": "res://art/species/0022_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 36776
+   }
+  },
+  "0023": {
+   "key": "0023",
+   "portrait": {
+    "path": "res://art/species/0023.png",
+    "w": 509,
+    "h": 512,
+    "bytes": 480438
+   },
+   "world": {
+    "path": "res://art/species/0023_world.png",
+    "w": 127,
+    "h": 128,
+    "bytes": 33816
+   }
+  },
+  "0024": {
+   "key": "0024",
+   "portrait": {
+    "path": "res://art/species/0024.png",
+    "w": 481,
+    "h": 512,
+    "bytes": 413317
+   },
+   "world": {
+    "path": "res://art/species/0024_world.png",
+    "w": 120,
+    "h": 128,
+    "bytes": 31863
+   }
+  },
+  "0025": {
+   "key": "0025",
+   "portrait": {
+    "path": "res://art/species/0025.png",
+    "w": 512,
+    "h": 479,
+    "bytes": 419337
+   },
+   "world": {
+    "path": "res://art/species/0025_world.png",
+    "w": 137,
+    "h": 128,
+    "bytes": 35932
+   }
+  },
+  "0026": {
+   "key": "0026",
+   "portrait": {
+    "path": "res://art/species/0026.png",
+    "w": 512,
+    "h": 504,
+    "bytes": 306842
+   },
+   "world": {
+    "path": "res://art/species/0026_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 24888
+   }
+  },
+  "0027": {
+   "key": "0027",
+   "portrait": {
+    "path": "res://art/species/0027.png",
+    "w": 450,
+    "h": 512,
+    "bytes": 402141
+   },
+   "world": {
+    "path": "res://art/species/0027_world.png",
+    "w": 113,
+    "h": 128,
+    "bytes": 31911
+   }
+  },
+  "0028": {
+   "key": "0028",
+   "portrait": {
+    "path": "res://art/species/0028.png",
+    "w": 512,
+    "h": 512,
+    "bytes": 504337
+   },
+   "world": {
+    "path": "res://art/species/0028_world.png",
+    "w": 128,
+    "h": 128,
+    "bytes": 38629
+   }
+  },
+  "0029": {
+   "key": "0029",
+   "portrait": {
+    "path": "res://art/species/0029.png",
+    "w": 512,
+    "h": 491,
+    "bytes": 283858
+   },
+   "world": {
+    "path": "res://art/species/0029_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 23252
+   }
+  },
+  "0030": {
+   "key": "0030",
+   "portrait": {
+    "path": "res://art/species/0030.png",
+    "w": 512,
+    "h": 457,
+    "bytes": 358871
+   },
+   "world": {
+    "path": "res://art/species/0030_world.png",
+    "w": 143,
+    "h": 128,
+    "bytes": 34615
+   }
+  },
+  "0031": {
+   "key": "0031",
+   "portrait": {
+    "path": "res://art/species/0031.png",
+    "w": 512,
+    "h": 489,
+    "bytes": 388635
+   },
+   "world": {
+    "path": "res://art/species/0031_world.png",
+    "w": 134,
+    "h": 128,
+    "bytes": 34203
+   }
+  },
+  "0032": {
+   "key": "0032",
+   "portrait": {
+    "path": "res://art/species/0032.png",
+    "w": 512,
+    "h": 503,
+    "bytes": 481491
+   },
+   "world": {
+    "path": "res://art/species/0032_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 37712
+   }
+  },
+  "0033": {
+   "key": "0033",
+   "portrait": {
+    "path": "res://art/species/0033.png",
+    "w": 508,
+    "h": 512,
+    "bytes": 459471
+   },
+   "world": {
+    "path": "res://art/species/0033_world.png",
+    "w": 127,
+    "h": 128,
+    "bytes": 35917
+   }
+  },
+  "0034": {
+   "key": "0034",
+   "portrait": {
+    "path": "res://art/species/0034.png",
+    "w": 512,
+    "h": 476,
+    "bytes": 362282
+   },
+   "world": {
+    "path": "res://art/species/0034_world.png",
+    "w": 138,
+    "h": 128,
+    "bytes": 34623
+   }
+  },
+  "0035": {
+   "key": "0035",
+   "portrait": {
+    "path": "res://art/species/0035.png",
+    "w": 511,
+    "h": 512,
+    "bytes": 464313
+   },
+   "world": {
+    "path": "res://art/species/0035_world.png",
+    "w": 128,
+    "h": 128,
+    "bytes": 38144
+   }
+  },
+  "0036": {
+   "key": "0036",
+   "portrait": {
+    "path": "res://art/species/0036.png",
+    "w": 512,
+    "h": 470,
+    "bytes": 332485
+   },
+   "world": {
+    "path": "res://art/species/0036_world.png",
+    "w": 139,
+    "h": 128,
+    "bytes": 31422
+   }
+  },
+  "0037": {
+   "key": "0037",
+   "portrait": {
+    "path": "res://art/species/0037.png",
+    "w": 512,
+    "h": 503,
+    "bytes": 516670
+   },
+   "world": {
+    "path": "res://art/species/0037_world.png",
+    "w": 130,
+    "h": 128,
+    "bytes": 41945
+   }
+  },
+  "0038": {
+   "key": "0038",
+   "portrait": {
+    "path": "res://art/species/0038.png",
+    "w": 490,
+    "h": 512,
+    "bytes": 394704
+   },
+   "world": {
+    "path": "res://art/species/0038_world.png",
+    "w": 123,
+    "h": 128,
+    "bytes": 26885
+   }
+  },
+  "0039": {
+   "key": "0039",
+   "portrait": {
+    "path": "res://art/species/0039.png",
+    "w": 459,
+    "h": 512,
+    "bytes": 286497
+   },
+   "world": {
+    "path": "res://art/species/0039_world.png",
+    "w": 115,
+    "h": 128,
+    "bytes": 23248
+   }
+  },
+  "0040": {
+   "key": "0040",
+   "portrait": {
+    "path": "res://art/species/0040.png",
+    "w": 512,
+    "h": 486,
+    "bytes": 447912
+   },
+   "world": {
+    "path": "res://art/species/0040_world.png",
+    "w": 135,
+    "h": 128,
+    "bytes": 39347
+   }
+  }
+ },
+ "report": {
+  "errors": 0,
+  "warns": 0,
+  "items": []
+ }
+}
